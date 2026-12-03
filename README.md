@@ -40,12 +40,8 @@ As duas ISOs têm **1.990.492.160 bytes**. A aplicação do patch extraído do Z
 6. **Vídeos e versão 1.0.1.** Os vídeos foram exportados para triagem com **FFmpeg**. Os SRTs de `blur01` a `blur05` passaram por revisão de ortografia, pontuação e sentido com apoio de uma transcrição local das falas em inglês. A revisão ajustou 35 dos 50 trechos e preservou todos os tempos. O FFmpeg gravou as legendas nos quadros e o **RAD Video Tools** recompilou os vídeos em Bink 1. A reinserção preservou os pacotes de áudio originais, a taxa e a contagem de quadros. A versão 1.0.1 incorporou as cinco legendas revisadas.
 7. **Distribuição.** O **xdelta3** gerou o patch a partir da ISO original USA e da ISO final revisada. O pacote permite reconstruir a tradução usando a própria cópia do jogo.
 
-## Escopo da versão 1.0.1
-
-Os cinco vídeos `blur` têm legendas embutidas. O vídeo de introdução e os demais vídeos mantêm o conteúdo original. Seis imagens e três miniaturas vinculadas ficaram reservadas para edição manual e podem aparecer em inglês.
-
 ## Créditos
 
-- **Cinza** — revisão e edições manuais do projeto.
+- **Sr. Cinza** — revisão e edições manuais do projeto.
 - **ChatGPT Codex · GPT 6.2 Sol** — propostas de tradução e apoio técnico. **ImageGen** — edição de elementos gráficos.
 - **Tribo Gamer** — tradução de PC usada como referência e fonte dos SRTs dos cinco vídeos `blur`.
